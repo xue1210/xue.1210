@@ -1,0 +1,1907 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>薛盈盈 | AI视频设计师 · AI Video Designer Portfolio</title>
+<meta name="description" content="薛盈盈 - 2025届应届毕业生，AI视频设计师、AIGC视觉设计师个人作品集，涵盖AI真人短剧、AI动画、TVC广告、创意剧情广告全流程作品。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+/* ============ Reset & Base ============ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg-0:#070710;
+  --bg-1:#0D0D1C;
+  --bg-2:#15152B;
+  --bg-card:rgba(26,26,50,0.55);
+  --border:rgba(139,92,246,0.18);
+  --border-light:rgba(255,255,255,0.08);
+  --text-1:#F5F5FA;
+  --text-2:#B8B8D0;
+  --text-3:#8A8AA8;
+  --accent-1:#8B5CF6;
+  --accent-2:#6366F1;
+  --accent-3:#EC4899;
+  --accent-4:#22D3EE;
+  --gold:#E9B949;
+  --gradient-1:linear-gradient(135deg,#8B5CF6 0%,#6366F1 50%,#22D3EE 100%);
+  --gradient-2:linear-gradient(135deg,#EC4899 0%,#8B5CF6 50%,#6366F1 100%);
+  --gradient-gold:linear-gradient(135deg,#F59E0B 0%,#E9B949 50%,#FDE68A 100%);
+  --shadow-1:0 10px 40px -10px rgba(139,92,246,0.4);
+  --shadow-2:0 25px 60px -15px rgba(0,0,0,0.6);
+  --radius-lg:24px;
+  --radius-md:16px;
+  --radius-sm:10px;
+}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  font-family:'Inter','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif;
+  background:var(--bg-0);
+  color:var(--text-1);
+  line-height:1.7;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none;transition:all .3s ease}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.container{width:100%;max-width:1280px;margin:0 auto;padding:0 24px}
+@media(min-width:768px){.container{padding:0 40px}}
+
+/* ============ Background Orbs ============ */
+.bg-orbs{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.orb{position:absolute;border-radius:50%;filter:blur(120px);opacity:0.4;animation:float 18s ease-in-out infinite}
+.orb-1{width:500px;height:500px;background:radial-gradient(circle,#8B5CF6,transparent 70%);top:-10%;left:-10%;animation-delay:0s}
+.orb-2{width:600px;height:600px;background:radial-gradient(circle,#6366F1,transparent 70%);top:30%;right:-15%;animation-delay:-6s}
+.orb-3{width:450px;height:450px;background:radial-gradient(circle,#EC4899,transparent 70%);bottom:-10%;left:20%;animation-delay:-12s}
+.orb-4{width:350px;height:350px;background:radial-gradient(circle,#22D3EE,transparent 70%);top:50%;left:40%;animation-delay:-3s;opacity:.25}
+@keyframes float{
+  0%,100%{transform:translate(0,0) scale(1)}
+  33%{transform:translate(40px,-30px) scale(1.08)}
+  66%{transform:translate(-30px,40px) scale(.95)}
+}
+.grid-bg{
+  position:fixed;inset:0;z-index:-1;opacity:.04;pointer-events:none;
+  background-image:
+    linear-gradient(rgba(139,92,246,.5) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(139,92,246,.5) 1px,transparent 1px);
+  background-size:60px 60px;
+}
+
+/* ============ Navigation ============ */
+.navbar{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  padding:18px 0;
+  transition:all .35s ease;
+  backdrop-filter:blur(0);
+}
+.navbar.scrolled{
+  background:rgba(7,7,16,0.75);
+  backdrop-filter:blur(20px) saturate(180%);
+  -webkit-backdrop-filter:blur(20px) saturate(180%);
+  border-bottom:1px solid var(--border-light);
+  padding:12px 0;
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand-logo{
+  width:42px;height:42px;border-radius:12px;
+  background:var(--gradient-1);
+  display:flex;align-items:center;justify-content:center;
+  font-weight:900;color:#fff;font-size:18px;
+  box-shadow:0 8px 24px -6px rgba(139,92,246,.6);
+  font-family:'Playfair Display',serif;
+}
+.brand-text{display:flex;flex-direction:column;line-height:1.1}
+.brand-cn{font-weight:700;font-size:17px;letter-spacing:1px}
+.brand-en{font-size:11px;color:var(--text-3);letter-spacing:2px;text-transform:uppercase}
+.nav-links{display:none;align-items:center;gap:4px}
+@media(min-width:1024px){.nav-links{display:flex}}
+.nav-links a{
+  position:relative;padding:8px 16px;font-size:14px;color:var(--text-2);
+  font-weight:500;border-radius:8px;
+}
+.nav-links a:hover,.nav-links a.active{color:var(--text-1)}
+.nav-links a::after{
+  content:"";position:absolute;bottom:2px;left:50%;transform:translateX(-50%);
+  width:0;height:2px;background:var(--gradient-1);border-radius:2px;
+  transition:width .3s ease;
+}
+.nav-links a:hover::after,.nav-links a.active::after{width:24px}
+.nav-cta{display:none}
+@media(min-width:1024px){.nav-cta{display:block}}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:13px 28px;border-radius:999px;font-weight:600;font-size:14px;
+  transition:all .35s cubic-bezier(.4,0,.2,1);position:relative;overflow:hidden;
+  white-space:nowrap;
+}
+.btn-primary{
+  background:var(--gradient-1);color:#fff;
+  box-shadow:0 10px 30px -8px rgba(139,92,246,.5);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 40px -10px rgba(139,92,246,.65)}
+.btn-ghost{
+  background:transparent;color:var(--text-1);
+  border:1px solid var(--border-light);
+}
+.btn-ghost:hover{
+  background:rgba(139,92,246,0.1);
+  border-color:rgba(139,92,246,0.4);
+  transform:translateY(-2px);
+}
+.btn-outline{
+  background:rgba(255,255,255,.03);
+  border:1px solid var(--border);
+  color:var(--text-1);
+}
+.btn-outline:hover{
+  background:rgba(139,92,246,.12);
+  border-color:var(--accent-1);
+  transform:translateY(-2px);
+}
+.btn-lg{padding:17px 36px;font-size:15px}
+
+/* Hamburger Menu */
+.menu-btn{display:flex;flex-direction:column;gap:5px;padding:10px 8px;z-index:200}
+@media(min-width:1024px){.menu-btn{display:none}}
+.menu-btn span{
+  display:block;width:24px;height:2px;background:var(--text-1);
+  border-radius:2px;transition:all .3s ease;
+}
+.menu-btn.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-btn.open span:nth-child(2){opacity:0}
+.menu-btn.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+.mobile-menu{
+  position:fixed;inset:0;z-index:150;
+  background:rgba(7,7,16,0.97);
+  backdrop-filter:blur(30px);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:8px;padding:100px 24px;
+  opacity:0;visibility:hidden;pointer-events:none;
+  transition:all .4s cubic-bezier(.4,0,.2,1);
+}
+.mobile-menu.open{opacity:1;visibility:visible;pointer-events:auto}
+.mobile-menu a{
+  font-size:22px;font-weight:600;color:var(--text-2);
+  padding:14px 28px;border-radius:12px;
+  transition:all .3s ease;
+}
+.mobile-menu a:hover,.mobile-menu a.active{
+  color:var(--text-1);background:rgba(139,92,246,.12);
+}
+.mobile-menu-cta{margin-top:32px}
+
+/* ============ Section Base ============ */
+section{padding:100px 0;position:relative}
+@media(max-width:767px){section{padding:70px 0}}
+.section-header{text-align:center;margin-bottom:64px}
+@media(max-width:767px){.section-header{margin-bottom:44px}}
+.section-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:6px 16px;border-radius:999px;
+  background:rgba(139,92,246,.1);
+  border:1px solid var(--border);
+  color:var(--accent-1);
+  font-size:12px;font-weight:600;
+  letter-spacing:2px;text-transform:uppercase;
+  margin-bottom:18px;
+}
+.section-eyebrow i{font-size:10px}
+.section-title{
+  font-family:'Playfair Display','Noto Sans SC',serif;
+  font-size:clamp(32px,5vw,52px);
+  font-weight:700;line-height:1.2;margin-bottom:16px;
+}
+.section-title .grad{
+  background:var(--gradient-2);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+}
+.section-desc{
+  font-size:16px;color:var(--text-2);
+  max-width:640px;margin:0 auto;
+}
+.reveal{
+  opacity:0;transform:translateY(30px);
+  transition:opacity .8s ease, transform .8s cubic-bezier(.2,.8,.2,1);
+  transition-delay:var(--delay,0s);
+}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* ============ Hero Section ============ */
+.hero{
+  min-height:100vh;display:flex;align-items:center;
+  padding:140px 0 80px;position:relative;overflow:hidden;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1fr;gap:60px;align-items:center;
+}
+@media(min-width:1024px){.hero-grid{grid-template-columns:1.15fr .85fr;gap:80px}}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:8px 20px;border-radius:999px;
+  background:rgba(139,92,246,.1);
+  border:1px solid var(--border);
+  font-size:13px;font-weight:500;
+  margin-bottom:28px;
+  backdrop-filter:blur(10px);
+}
+.status-dot{
+  width:8px;height:8px;border-radius:50%;background:#10B981;
+  box-shadow:0 0 0 4px rgba(16,185,129,.2);
+  animation:pulse 2s ease-in-out infinite;
+}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(16,185,129,.2)}50%{box-shadow:0 0 0 8px rgba(16,185,129,.05)}}
+.hero-eyebrow .tag{background:var(--gradient-gold);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-weight:700}
+.hero-title{
+  font-family:'Playfair Display','Noto Sans SC',serif;
+  font-size:clamp(40px,7vw,84px);
+  font-weight:700;line-height:1.05;letter-spacing:-.02em;
+  margin-bottom:24px;
+}
+.hero-title .line{display:block}
+.hero-title .grad-line{
+  background:var(--gradient-2);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.hero-subtitle{
+  font-size:clamp(15px,1.8vw,18px);
+  color:var(--text-2);
+  max-width:560px;margin-bottom:36px;line-height:1.8;
+}
+.hero-roles{
+  display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px;
+}
+.role-chip{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:9px 18px;border-radius:999px;
+  background:rgba(255,255,255,.03);
+  border:1px solid var(--border-light);
+  font-size:13px;font-weight:500;color:var(--text-2);
+  transition:all .3s ease;
+}
+.role-chip:hover{
+  background:rgba(139,92,246,.1);
+  border-color:rgba(139,92,246,.4);
+  color:var(--text-1);
+  transform:translateY(-2px);
+}
+.role-chip i{color:var(--accent-1)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:48px}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+  padding-top:32px;
+  border-top:1px solid var(--border-light);
+  max-width:500px;
+}
+.stat-num{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(28px,4vw,40px);font-weight:700;
+  background:var(--gradient-1);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+  line-height:1;
+}
+.stat-label{font-size:12px;color:var(--text-3);margin-top:8px;letter-spacing:1px}
+
+/* Hero Visual */
+.hero-visual{
+  position:relative;display:flex;justify-content:center;align-items:center;
+  min-height:500px;
+}
+@media(max-width:1023px){.hero-visual{min-height:420px}}
+.visual-card{
+  position:relative;width:100%;max-width:440px;aspect-ratio:3/4;
+  border-radius:var(--radius-lg);
+  background:linear-gradient(145deg,rgba(139,92,246,.18),rgba(34,211,238,.08));
+  border:1px solid var(--border);
+  overflow:hidden;
+  box-shadow:var(--shadow-2), 0 0 0 1px rgba(255,255,255,.03);
+  transform:perspective(1200px) rotateY(-5deg) rotateX(3deg);
+  transition:transform .6s cubic-bezier(.2,.8,.2,1);
+}
+.visual-card:hover{transform:perspective(1200px) rotateY(0) rotateX(0) scale(1.02)}
+.visual-bg{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 30% 20%,rgba(236,72,153,.35),transparent 50%),
+    radial-gradient(circle at 70% 80%,rgba(34,211,238,.3),transparent 50%),
+    linear-gradient(135deg,#1a1036 0%,#0f1a35 100%);
+}
+.visual-avatar{
+  position:absolute;inset:0;
+  display:flex;align-items:center;justify-content:center;
+  flex-direction:column;gap:24px;padding:40px;
+}
+.avatar-circle{
+  width:180px;height:180px;border-radius:50%;
+  background:var(--gradient-2);
+  display:flex;align-items:center;justify-content:center;
+  position:relative;
+  box-shadow:0 20px 60px rgba(139,92,246,.4), inset 0 0 0 1px rgba(255,255,255,.2);
+}
+@media(max-width:767px){.avatar-circle{width:150px;height:150px}}
+.avatar-circle::before{
+  content:"";position:absolute;inset:-8px;border-radius:50%;
+  border:1px dashed rgba(233,185,73,.6);
+  animation:spin 20s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.avatar-circle i{font-size:72px;color:#fff;opacity:.95}
+@media(max-width:767px){.avatar-circle i{font-size:58px}}
+.visual-info{text-align:center;z-index:2;position:relative}
+.visual-name{font-family:'Playfair Display',serif;font-size:28px;font-weight:700;margin-bottom:4px}
+.visual-title{font-size:14px;color:var(--text-3);letter-spacing:2px;text-transform:uppercase}
+.visual-tags{
+  position:absolute;inset:0;padding:20px;pointer-events:none;
+}
+.float-tag{
+  position:absolute;
+  padding:10px 16px;border-radius:999px;
+  background:rgba(255,255,255,.06);
+  backdrop-filter:blur(10px);
+  border:1px solid var(--border-light);
+  display:flex;align-items:center;gap:8px;
+  font-size:12px;font-weight:500;
+  animation:tagFloat 5s ease-in-out infinite;
+}
+.float-tag.t1{top:8%;left:4%;animation-delay:0s}
+.float-tag.t2{top:18%;right:-4%;animation-delay:-1.2s}
+.float-tag.t3{bottom:22%;left:-6%;animation-delay:-2.5s}
+.float-tag.t4{bottom:10%;right:6%;animation-delay:-3.8s}
+@keyframes tagFloat{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-10px)}
+}
+.float-tag i{font-size:14px}
+.float-tag.t1 i{color:#EC4899}
+.float-tag.t2 i{color:#22D3EE}
+.float-tag.t3 i{color:#E9B949}
+.float-tag.t4 i{color:#8B5CF6}
+
+/* Decorative */
+.visual-ring{
+  position:absolute;width:110%;height:110%;border-radius:50%;
+  border:1px solid rgba(139,92,246,.15);
+  top:50%;left:50%;transform:translate(-50%,-50%);
+}
+.visual-ring.r2{width:130%;height:130%;border-style:dashed;opacity:.4;animation:spin 40s linear infinite reverse}
+
+/* ============ About Section ============ */
+.about-grid{
+  display:grid;grid-template-columns:1fr;gap:48px;
+}
+@media(min-width:1024px){.about-grid{grid-template-columns:1fr 1.1fr;gap:72px}}
+.about-info h3{
+  font-family:'Playfair Display',serif;
+  font-size:28px;font-weight:700;margin-bottom:20px;
+}
+.about-info .lead{
+  font-size:17px;color:var(--text-2);
+  line-height:1.9;margin-bottom:28px;
+}
+.info-list{display:flex;flex-direction:column;gap:16px;margin-bottom:32px}
+.info-item{
+  display:flex;gap:16px;align-items:flex-start;
+  padding:16px 20px;
+  background:var(--bg-card);
+  border:1px solid var(--border-light);
+  border-radius:var(--radius-md);
+  transition:all .3s ease;
+}
+.info-item:hover{
+  border-color:var(--border);
+  transform:translateX(4px);
+  background:rgba(139,92,246,.06);
+}
+.info-icon{
+  width:42px;height:42px;border-radius:12px;flex-shrink:0;
+  background:rgba(139,92,246,.12);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--accent-1);font-size:16px;
+}
+.info-body .label{font-size:11px;color:var(--text-3);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:4px}
+.info-body .value{font-size:15px;color:var(--text-1);font-weight:500}
+.info-body .value a:hover{color:var(--accent-1)}
+.about-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+@media(max-width:520px){.about-cards{grid-template-columns:1fr}}
+.quick-card{
+  padding:28px 24px;
+  background:var(--bg-card);
+  border:1px solid var(--border-light);
+  border-radius:var(--radius-md);
+  position:relative;overflow:hidden;
+  transition:all .4s cubic-bezier(.2,.8,.2,1);
+}
+.quick-card::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:2px;
+  background:var(--gradient-1);transform:scaleX(0);transform-origin:left;
+  transition:transform .4s ease;
+}
+.quick-card:hover{
+  transform:translateY(-6px);
+  border-color:var(--border);
+  box-shadow:var(--shadow-1);
+}
+.quick-card:hover::before{transform:scaleX(1)}
+.quick-card .q-icon{
+  width:48px;height:48px;border-radius:14px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:22px;margin-bottom:16px;
+}
+.quick-card .q-icon.c1{background:rgba(236,72,153,.12);color:#EC4899}
+.quick-card .q-icon.c2{background:rgba(99,102,241,.12);color:#6366F1}
+.quick-card .q-icon.c3{background:rgba(34,211,238,.12);color:#22D3EE}
+.quick-card .q-icon.c4{background:rgba(233,185,73,.12);color:#E9B949}
+.quick-card h4{font-size:17px;font-weight:700;margin-bottom:6px}
+.quick-card p{font-size:13px;color:var(--text-3);line-height:1.6}
+
+/* ============ Timeline Section (Education + Work) ============ */
+.bg-alt{background:linear-gradient(180deg,transparent,rgba(139,92,246,.03) 30%,rgba(99,102,241,.03) 70%,transparent)}
+.timeline-wrap{
+  display:grid;grid-template-columns:1fr;gap:80px;
+}
+@media(min-width:1024px){.timeline-wrap{grid-template-columns:1fr 1fr;gap:64px}}
+.timeline-col h3{
+  font-family:'Playfair Display',serif;
+  font-size:24px;font-weight:700;margin-bottom:36px;
+  display:flex;align-items:center;gap:12px;
+}
+.timeline-col h3 .t-icon{
+  width:44px;height:44px;border-radius:12px;
+  background:var(--gradient-1);
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;color:#fff;
+}
+.timeline{position:relative;padding-left:32px}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:8px;bottom:0;
+  width:2px;background:linear-gradient(180deg,rgba(139,92,246,.6),rgba(34,211,238,.2));
+  border-radius:2px;
+}
+.tl-item{position:relative;padding-bottom:36px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-32px;top:6px;
+  width:24px;height:24px;border-radius:50%;
+  background:var(--bg-1);
+  border:2px solid var(--accent-1);
+  z-index:2;
+}
+.tl-item::after{
+  content:"";position:absolute;left:-26px;top:12px;
+  width:12px;height:12px;border-radius:50%;
+  background:var(--gradient-1);
+  z-index:3;
+  box-shadow:0 0 0 4px rgba(139,92,246,.15);
+}
+.tl-date{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:12px;font-weight:600;color:var(--accent-1);
+  background:rgba(139,92,246,.08);
+  padding:5px 12px;border-radius:999px;
+  margin-bottom:12px;letter-spacing:.5px;
+}
+.tl-title{font-size:18px;font-weight:700;margin-bottom:4px}
+.tl-org{font-size:14px;color:var(--text-3);margin-bottom:14px}
+.tl-content{color:var(--text-2);font-size:14px;line-height:1.85}
+.tl-content p{margin-bottom:10px}
+.tl-content ul{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+.tl-content ul li{
+  position:relative;padding-left:18px;font-size:13.5px;line-height:1.75;
+}
+.tl-content ul li::before{
+  content:"▸";position:absolute;left:0;top:0;color:var(--accent-1);
+}
+.tl-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tl-tag{
+  padding:4px 11px;border-radius:6px;
+  background:rgba(255,255,255,.03);
+  border:1px solid var(--border-light);
+  font-size:11px;color:var(--text-3);font-weight:500;
+}
+.tl-result{
+  display:inline-flex;align-items:center;gap:6px;
+  margin-top:12px;padding:8px 14px;
+  background:linear-gradient(135deg,rgba(233,185,73,.12),rgba(245,158,11,.08));
+  border:1px solid rgba(233,185,73,.25);
+  border-radius:10px;
+  font-size:12.5px;color:var(--gold);font-weight:500;
+}
+
+/* ============ Projects Section ============ */
+.projects-grid{
+  display:grid;grid-template-columns:1fr;gap:28px;
+}
+@media(min-width:768px){.projects-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1200px){.projects-grid{grid-template-columns:repeat(2,1fr);gap:32px}}
+.project-card{
+  position:relative;
+  border-radius:var(--radius-lg);
+  overflow:hidden;
+  background:var(--bg-card);
+  border:1px solid var(--border-light);
+  transition:all .5s cubic-bezier(.2,.8,.2,1);
+  display:flex;flex-direction:column;
+  min-height:480px;
+}
+.project-card:hover{
+  transform:translateY(-10px);
+  border-color:var(--border);
+  box-shadow:0 30px 80px -20px rgba(139,92,246,.35), var(--shadow-2);
+}
+.pj-header{
+  padding:32px 32px 20px;position:relative;overflow:hidden;
+  display:flex;flex-direction:column;gap:16px;flex:0 0 auto;
+}
+.pj-header::before{
+  content:"";position:absolute;inset:0;
+  opacity:.85;z-index:0;
+}
+.pj-card-1 .pj-header::before{background:linear-gradient(135deg,rgba(236,72,153,.22),rgba(139,92,246,.18) 50%,transparent)}
+.pj-card-2 .pj-header::before{background:linear-gradient(135deg,rgba(99,102,241,.22),rgba(34,211,238,.18) 50%,transparent)}
+.pj-card-3 .pj-header::before{background:linear-gradient(135deg,rgba(233,185,73,.2),rgba(236,72,153,.16) 50%,transparent)}
+.pj-card-4 .pj-header::before{background:linear-gradient(135deg,rgba(34,211,238,.22),rgba(99,102,241,.18) 50%,transparent)}
+.pj-header .pj-top{display:flex;justify-content:space-between;align-items:flex-start;position:relative;z-index:2}
+.pj-cat{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:6px 14px;border-radius:999px;
+  background:rgba(255,255,255,.08);
+  backdrop-filter:blur(10px);
+  border:1px solid var(--border-light);
+  font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;
+}
+.pj-num{
+  font-family:'Playfair Display',serif;
+  font-size:44px;font-weight:700;opacity:.15;line-height:1;
+  position:relative;z-index:2;
+}
+.pj-header h3{
+  font-family:'Playfair Display',serif;
+  font-size:22px;font-weight:700;line-height:1.4;position:relative;z-index:2;
+}
+.pj-date{
+  display:flex;align-items:center;gap:8px;
+  font-size:12px;color:var(--text-3);position:relative;z-index:2;
+}
+.pj-date i{color:var(--accent-1)}
+.pj-body{
+  padding:0 32px 32px;display:flex;flex-direction:column;gap:20px;flex:1;
+}
+.pj-desc{
+  padding:16px 18px;
+  background:rgba(255,255,255,.02);
+  border-left:3px solid var(--accent-1);
+  border-radius:0 10px 10px 0;
+  font-size:13.5px;color:var(--text-2);line-height:1.8;
+}
+.pj-section-label{
+  display:flex;align-items:center;gap:8px;
+  font-size:11px;font-weight:700;color:var(--text-3);
+  text-transform:uppercase;letter-spacing:1.5px;
+  margin-bottom:10px;
+}
+.pj-section-label::before{
+  content:"";width:18px;height:1.5px;background:var(--gradient-1);border-radius:2px;
+}
+.pj-list{display:flex;flex-direction:column;gap:8px}
+.pj-list li{
+  position:relative;padding-left:18px;font-size:13px;color:var(--text-2);line-height:1.7;
+}
+.pj-list li::before{
+  content:"";position:absolute;left:0;top:8px;
+  width:6px;height:6px;border-radius:50%;
+  background:var(--gradient-1);
+}
+.pj-skills{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:16px;border-top:1px solid var(--border-light)}
+.pj-skill{
+  padding:5px 12px;border-radius:6px;
+  background:rgba(139,92,246,.08);
+  border:1px solid rgba(139,92,246,.18);
+  font-size:11px;font-weight:500;color:var(--text-2);
+  transition:all .25s ease;
+}
+.pj-skill:hover{
+  background:rgba(139,92,246,.18);
+  color:var(--text-1);
+  transform:translateY(-1px);
+}
+.pj-badge{
+  position:absolute;top:24px;right:24px;
+  padding:6px 12px;border-radius:8px;
+  font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;
+  z-index:3;
+}
+.pj-badge.gold{background:var(--gradient-gold);color:#1a1200}
+.pj-badge.purple{background:var(--gradient-1);color:#fff}
+.pj-badge.cyan{background:linear-gradient(135deg,#22D3EE,#6366F1);color:#fff}
+.pj-badge.pink{background:linear-gradient(135deg,#EC4899,#8B5CF6);color:#fff}
+
+/* ============ Skills Section ============ */
+.skills-grid{
+  display:grid;grid-template-columns:1fr;gap:48px;
+}
+@media(min-width:1024px){.skills-grid{grid-template-columns:repeat(2,1fr);gap:64px}}
+.skills-left h3{
+  font-family:'Playfair Display',serif;
+  font-size:26px;font-weight:700;margin-bottom:16px;line-height:1.3;
+}
+.skills-left h3 .grad{background:var(--gradient-2);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.skills-lede{color:var(--text-2);font-size:15px;margin-bottom:36px;line-height:1.8}
+.skill-bars{display:flex;flex-direction:column;gap:24px}
+.skill-bar-wrap .skill-head{
+  display:flex;justify-content:space-between;align-items:center;
+  margin-bottom:10px;
+}
+.skill-name{
+  display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;
+}
+.skill-name i{width:22px;color:var(--accent-1);font-size:14px;text-align:center}
+.skill-pct{font-size:12px;font-weight:700;color:var(--accent-1);font-family:'Playfair Display',serif}
+.skill-track{
+  height:8px;border-radius:999px;
+  background:rgba(255,255,255,.05);
+  overflow:hidden;position:relative;
+}
+.skill-fill{
+  height:100%;border-radius:999px;
+  background:var(--gradient-1);
+  width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1);
+  position:relative;
+}
+.skill-fill::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent);
+  animation:shimmer 2.5s ease-in-out infinite;
+}
+@keyframes shimmer{
+  0%{transform:translateX(-100%)}
+  100%{transform:translateX(100%)}
+}
+.skills-right{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;align-content:start}
+.skill-card{
+  padding:22px 18px;
+  background:var(--bg-card);
+  border:1px solid var(--border-light);
+  border-radius:var(--radius-md);
+  transition:all .35s cubic-bezier(.2,.8,.2,1);
+  position:relative;overflow:hidden;
+}
+.skill-card::after{
+  content:"";position:absolute;bottom:0;left:0;right:0;height:3px;
+  background:var(--gradient-1);transform:scaleX(0);transform-origin:left;
+  transition:transform .4s ease;
+}
+.skill-card:hover{
+  transform:translateY(-5px);
+  border-color:var(--border);
+  background:rgba(139,92,246,.05);
+}
+.skill-card:hover::after{transform:scaleX(1)}
+.skill-card .sc-icon{
+  width:44px;height:44px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:14px;font-size:18px;
+}
+.skill-card:nth-child(7n+1) .sc-icon{background:rgba(139,92,246,.12);color:#8B5CF6}
+.skill-card:nth-child(7n+2) .sc-icon{background:rgba(236,72,153,.12);color:#EC4899}
+.skill-card:nth-child(7n+3) .sc-icon{background:rgba(34,211,238,.12);color:#22D3EE}
+.skill-card:nth-child(7n+4) .sc-icon{background:rgba(99,102,241,.12);color:#6366F1}
+.skill-card:nth-child(7n+5) .sc-icon{background:rgba(233,185,73,.12);color:#E9B949}
+.skill-card:nth-child(7n+6) .sc-icon{background:rgba(16,185,129,.12);color:#10B981}
+.skill-card:nth-child(7n+7) .sc-icon{background:rgba(249,115,22,.12);color:#F97316}
+.skill-card h4{font-size:15px;font-weight:700;margin-bottom:6px}
+.skill-card p{font-size:12.5px;color:var(--text-3);line-height:1.65}
+
+/* ============ Strengths Section ============ */
+.strengths-grid{
+  display:grid;grid-template-columns:1fr;gap:24px;
+}
+@media(min-width:768px){.strengths-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.strengths-grid{grid-template-columns:repeat(3,1fr)}}
+.strength-card{
+  padding:36px 30px;
+  background:var(--bg-card);
+  border:1px solid var(--border-light);
+  border-radius:var(--radius-lg);
+  transition:all .45s cubic-bezier(.2,.8,.2,1);
+  position:relative;overflow:hidden;
+}
+.strength-card::before{
+  content:"";position:absolute;top:-80px;right:-80px;
+  width:200px;height:200px;border-radius:50%;
+  background:var(--gradient-1);opacity:0;filter:blur(50px);
+  transition:opacity .5s ease;
+}
+.strength-card:hover{
+  transform:translateY(-8px);
+  border-color:var(--border);
+  box-shadow:var(--shadow-1);
+}
+.strength-card:hover::before{opacity:.12}
+.strength-card .st-num{
+  font-family:'Playfair Display',serif;
+  font-size:52px;font-weight:700;line-height:1;
+  background:var(--gradient-1);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+  margin-bottom:20px;opacity:.6;
+}
+.strength-card .st-icon{
+  position:absolute;top:32px;right:30px;
+  width:46px;height:46px;border-radius:14px;
+  background:rgba(255,255,255,.04);
+  border:1px solid var(--border-light);
+  display:flex;align-items:center;justify-content:center;
+  font-size:18px;color:var(--accent-1);
+  transition:all .3s ease;
+}
+.strength-card:hover .st-icon{
+  background:var(--gradient-1);color:#fff;border-color:transparent;
+  transform:rotate(-10deg) scale(1.08);
+}
+.strength-card h4{
+  font-size:19px;font-weight:700;margin-bottom:12px;position:relative;
+}
+.strength-card p{
+  font-size:14px;color:var(--text-2);line-height:1.8;position:relative;
+}
+
+/* ============ About Me / Self Evaluation ============ */
+.eval-wrap{
+  display:grid;grid-template-columns:1fr;gap:40px;
+  padding:48px;
+  background:
+    radial-gradient(circle at top right,rgba(139,92,246,.12),transparent 50%),
+    radial-gradient(circle at bottom left,rgba(34,211,238,.08),transparent 50%),
+    var(--bg-card);
+  border:1px solid var(--border);
+  border-radius:var(--radius-lg);
+}
+@media(min-width:1024px){.eval-wrap{grid-template-columns:1fr 2fr;gap:64px;padding:60px}}
+.eval-side{
+  display:flex;flex-direction:column;justify-content:center;gap:28px;
+  padding-bottom:28px;border-bottom:1px solid var(--border-light);
+}
+@media(min-width:1024px){.eval-side{border-bottom:none;border-right:1px solid var(--border-light);padding-bottom:0;padding-right:24px}}
+.eval-badge{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:10px 20px;border-radius:999px;
+  background:rgba(233,185,73,.1);
+  border:1px solid rgba(233,185,73,.3);
+  color:var(--gold);font-weight:600;font-size:13px;
+  width:fit-content;
+}
+.eval-side h3{
+  font-family:'Playfair Display',serif;
+  font-size:32px;font-weight:700;line-height:1.25;
+}
+.eval-side h3 .grad{
+  background:var(--gradient-2);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.eval-stat-row{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.es-item{
+  padding:16px;
+  background:rgba(255,255,255,.03);
+  border:1px solid var(--border-light);
+  border-radius:var(--radius-md);
+  text-align:center;
+}
+.es-item .es-num{
+  font-family:'Playfair Display',serif;
+  font-size:26px;font-weight:700;
+  background:var(--gradient-1);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.es-item .es-label{font-size:11px;color:var(--text-3);margin-top:4px;text-transform:uppercase;letter-spacing:1px}
+.eval-content{display:flex;flex-direction:column;gap:20px;justify-content:center}
+.eval-content p{
+  font-size:15.5px;color:var(--text-2);line-height:1.95;
+  padding-left:20px;
+  border-left:2px solid rgba(139,92,246,.3);
+}
+.eval-content p:first-letter{
+  font-family:'Playfair Display',serif;
+  font-size:30px;font-weight:700;
+  background:var(--gradient-2);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+  float:left;margin-right:6px;line-height:1;
+}
+.eval-sign{
+  margin-top:12px;padding-top:20px;border-top:1px solid var(--border-light);
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;
+}
+.sign-name{
+  font-family:'Playfair Display',serif;
+  font-size:22px;font-weight:700;font-style:italic;
+  background:var(--gradient-gold);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.sign-title{font-size:12px;color:var(--text-3);letter-spacing:2px;text-transform:uppercase}
+
+/* ============ Contact Section ============ */
+.contact-wrap{
+  display:grid;grid-template-columns:1fr;gap:40px;
+  padding:48px;
+  background:
+    radial-gradient(circle at 10% 0%,rgba(236,72,153,.08),transparent 40%),
+    radial-gradient(circle at 90% 100%,rgba(34,211,238,.08),transparent 40%),
+    var(--bg-card);
+  border:1px solid var(--border);
+  border-radius:var(--radius-lg);
+}
+@media(min-width:1024px){.contact-wrap{grid-template-columns:1fr 1.2fr;gap:56px;padding:56px}}
+.contact-left h3{
+  font-family:'Playfair Display',serif;
+  font-size:30px;font-weight:700;margin-bottom:14px;line-height:1.25;
+}
+.contact-left h3 .grad{
+  background:var(--gradient-2);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.contact-lede{color:var(--text-2);font-size:15px;line-height:1.85;margin-bottom:32px}
+.contact-items{display:flex;flex-direction:column;gap:16px;margin-bottom:32px}
+.contact-item{
+  display:flex;align-items:center;gap:16px;
+  padding:16px 18px;
+  background:rgba(255,255,255,.03);
+  border:1px solid var(--border-light);
+  border-radius:var(--radius-md);
+  transition:all .35s ease;
+}
+.contact-item:hover{
+  border-color:var(--border);
+  background:rgba(139,92,246,.08);
+  transform:translateX(4px);
+}
+.ci-icon{
+  width:46px;height:46px;border-radius:12px;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;font-size:17px;
+}
+.ci-icon.c1{background:rgba(139,92,246,.12);color:#8B5CF6}
+.ci-icon.c2{background:rgba(99,102,241,.12);color:#6366F1}
+.ci-icon.c3{background:rgba(34,211,238,.12);color:#22D3EE}
+.ci-icon.c4{background:rgba(236,72,153,.12);color:#EC4899}
+.ci-body .ci-label{font-size:11px;color:var(--text-3);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:3px}
+.ci-body .ci-value{font-size:14.5px;font-weight:500;color:var(--text-1)}
+.ci-body .ci-value a:hover{color:var(--accent-1)}
+.social-row{display:flex;gap:12px}
+.social-btn{
+  width:44px;height:44px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.04);
+  border:1px solid var(--border-light);
+  color:var(--text-2);font-size:16px;
+  transition:all .3s ease;
+}
+.social-btn:hover{
+  transform:translateY(-4px);
+  color:#fff;
+}
+.social-btn.s1:hover{background:#8B5CF6;border-color:transparent;box-shadow:0 8px 20px -5px rgba(139,92,246,.5)}
+.social-btn.s2:hover{background:#EC4899;border-color:transparent;box-shadow:0 8px 20px -5px rgba(236,72,153,.5)}
+.social-btn.s3:hover{background:#22D3EE;border-color:transparent;box-shadow:0 8px 20px -5px rgba(34,211,238,.5)}
+.social-btn.s4:hover{background:var(--gradient-gold);border-color:transparent;color:#1a1200;box-shadow:0 8px 20px -5px rgba(233,185,73,.5)}
+
+.contact-right{
+  padding:32px;
+  background:
+    linear-gradient(145deg,rgba(139,92,246,.1),rgba(34,211,238,.04));
+  border:1px solid var(--border);
+  border-radius:var(--radius-md);
+}
+@media(max-width:1023px){.contact-right{padding:28px 20px}}
+.contact-right h4{font-size:18px;font-weight:700;margin-bottom:8px}
+.contact-right>p{font-size:13px;color:var(--text-3);margin-bottom:24px}
+.form-group{margin-bottom:18px}
+.form-row{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:640px){.form-row{grid-template-columns:1fr 1fr}}
+.form-group label{
+  display:block;font-size:12px;font-weight:600;color:var(--text-3);
+  text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;
+}
+.form-group input,.form-group textarea{
+  width:100%;padding:13px 16px;
+  background:rgba(255,255,255,.04);
+  border:1px solid var(--border-light);
+  border-radius:12px;
+  color:var(--text-1);font-family:inherit;font-size:14px;
+  transition:all .3s ease;outline:none;
+}
+.form-group input::placeholder,.form-group textarea::placeholder{color:var(--text-3)}
+.form-group input:focus,.form-group textarea:focus{
+  border-color:var(--accent-1);
+  background:rgba(139,92,246,.06);
+  box-shadow:0 0 0 4px rgba(139,92,246,.1);
+}
+.form-group textarea{resize:vertical;min-height:110px}
+
+/* ============ Footer ============ */
+footer{
+  padding:48px 0 32px;
+  border-top:1px solid var(--border-light);
+  background:rgba(7,7,16,.6);
+}
+.footer-top{
+  display:grid;grid-template-columns:1fr;gap:32px;padding-bottom:32px;
+  border-bottom:1px solid var(--border-light);margin-bottom:24px;
+}
+@media(min-width:768px){.footer-top{grid-template-columns:2fr 1fr 1fr 1fr;gap:40px}}
+.foot-brand p{font-size:13px;color:var(--text-3);margin-top:14px;line-height:1.8;max-width:320px}
+.foot-col h5{
+  font-size:13px;font-weight:700;color:var(--text-1);
+  text-transform:uppercase;letter-spacing:1.5px;margin-bottom:18px;
+}
+.foot-col ul{display:flex;flex-direction:column;gap:10px}
+.foot-col ul a{font-size:13.5px;color:var(--text-3)}
+.foot-col ul a:hover{color:var(--accent-1);padding-left:4px}
+.foot-bottom{
+  display:flex;justify-content:space-between;align-items:center;
+  flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--text-3);
+}
+.heart{color:#EC4899;animation:beat 1.2s ease-in-out infinite;display:inline-block}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}
+
+/* ============ Back to Top ============ */
+.to-top{
+  position:fixed;bottom:30px;right:24px;z-index:90;
+  width:48px;height:48px;border-radius:14px;
+  background:var(--gradient-1);
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;font-size:16px;
+  box-shadow:0 10px 30px -8px rgba(139,92,246,.6);
+  opacity:0;visibility:hidden;transform:translateY(20px);
+  transition:all .35s cubic-bezier(.2,.8,.2,1);
+}
+.to-top.visible{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{transform:translateY(-5px) scale(1.05);box-shadow:0 15px 40px -5px rgba(139,92,246,.7)}
+
+/* ============ Utility ============ */
+.text-center{text-align:center}
+.mt-auto{margin-top:auto}
+</style>
+</head>
+<body>
+
+<!-- Background Effects -->
+<div class="bg-orbs">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  <div class="orb orb-4"></div>
+</div>
+<div class="grid-bg"></div>
+
+<!-- ========== Navbar ========== -->
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#hero" class="brand">
+      <div class="brand-logo">X</div>
+      <div class="brand-text">
+        <span class="brand-cn">薛盈盈</span>
+        <span class="brand-en">Xue Yingying</span>
+      </div>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">关于我</a>
+      <a href="#experience">经历</a>
+      <a href="#projects">项目作品</a>
+      <a href="#skills">专业技能</a>
+      <a href="#strengths">个人优势</a>
+      <a href="#contact">联系我</a>
+    </nav>
+    <a href="#contact" class="btn btn-primary nav-cta">
+      <i class="fas fa-paper-plane"></i> 获取简历
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-hidden="true">
+  <a href="#about" data-link>关于我 <span style="color:var(--text-3);font-size:13px;margin-left:8px">About</span></a>
+  <a href="#experience" data-link>学习与工作 <span style="color:var(--text-3);font-size:13px;margin-left:8px">Journey</span></a>
+  <a href="#projects" data-link>项目作品 <span style="color:var(--text-3);font-size:13px;margin-left:8px">Works</span></a>
+  <a href="#skills" data-link>专业技能 <span style="color:var(--text-3);font-size:13px;margin-left:8px">Skills</span></a>
+  <a href="#strengths" data-link>个人优势 <span style="color:var(--text-3);font-size:13px;margin-left:8px">Strengths</span></a>
+  <a href="#contact" data-link>联系我 <span style="color:var(--text-3);font-size:13px;margin-left:8px">Contact</span></a>
+  <div class="mobile-menu-cta">
+    <a href="#contact" class="btn btn-primary btn-lg" data-link>
+      <i class="fas fa-paper-plane"></i> 获取简历 PDF
+    </a>
+  </div>
+</div>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content reveal">
+        <div class="hero-eyebrow">
+          <span class="status-dot"></span>
+          <span>2025 应届毕业生 · <span class="tag">正在寻找新机会</span></span>
+        </div>
+        <h1 class="hero-title">
+          <span class="line">你好，我是</span>
+          <span class="line grad-line">薛盈盈</span>
+          <span class="line">AI 视频设计师</span>
+        </h1>
+        <p class="hero-subtitle">
+          深耕AI视频设计与AIGC视觉创作，熟练覆盖 AI 真人短剧、AI 动画短剧、TVC 商业广告、创意剧情广告全品类全流程制作。从创意策划、脚本撰写、AI素材生成到后期包装，一人即一队。
+        </p>
+        <div class="hero-roles">
+          <span class="role-chip"><i class="fas fa-film"></i> AI视频设计师</span>
+          <span class="role-chip"><i class="fas fa-video"></i> 短视频创意设计师</span>
+          <span class="role-chip"><i class="fas fa-magic"></i> AIGC视觉设计师</span>
+        </div>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary btn-lg">
+            <i class="fas fa-play-circle"></i> 浏览项目作品
+          </a>
+          <a href="#contact" class="btn btn-outline btn-lg">
+            <i class="fas fa-handshake"></i> 邀请合作
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="stat-num">4+</div>
+            <div class="stat-label">商业项目赛道</div>
+          </div>
+          <div>
+            <div class="stat-num">6+</div>
+            <div class="stat-label">独立视频项目</div>
+          </div>
+          <div>
+            <div class="stat-num">2y+</div>
+            <div class="stat-label">AI创作经验</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" style="--delay:.15s">
+        <div class="visual-card" id="visualCard">
+          <div class="visual-bg"></div>
+          <div class="visual-ring"></div>
+          <div class="visual-ring r2"></div>
+          <div class="visual-tags">
+            <div class="float-tag t1"><i class="fas fa-user-circle"></i> AI真人</div>
+            <div class="float-tag t2"><i class="fas fa-dragon"></i> AI动画</div>
+            <div class="float-tag t3"><i class="fas fa-ad"></i> TVC广告</div>
+            <div class="float-tag t4"><i class="fas fa-wand-magic-sparkles"></i> AIGC</div>
+          </div>
+          <div class="visual-avatar">
+            <div class="avatar-circle">
+              <i class="fas fa-user-astronaut"></i>
+            </div>
+            <div class="visual-info">
+              <div class="visual-name">Xue Yingying</div>
+              <div class="visual-title">AI Video Designer · 2025</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section id="about">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow"><i class="fas fa-sparkles"></i> About Me · 关于我</span>
+      <h2 class="section-title">把 <span class="grad">创意</span> 变成 <span class="grad">每一帧画面</span></h2>
+      <p class="section-desc">2025届应届毕业生，在校深耕 AI 视频创作，具备从 0 到 1 的全流程落地能力。</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-info reveal">
+        <h3>基本信息</h3>
+        <p class="lead">晋中信息学院视觉传达方向，在校系统学习设计、影视剪辑、新媒体策划，同时自主深耕 AIGC 视频工具链与全流程制作。</p>
+        <div class="info-list">
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-id-card"></i></div>
+            <div class="info-body">
+              <div class="label">姓名 / 性别 / 年龄</div>
+              <div class="value">薛盈盈 · 女 · 25 岁</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div class="info-body">
+              <div class="label">毕业院校</div>
+              <div class="value">晋中信息学院 · 2025 届应届毕业生</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-phone"></i></div>
+            <div class="info-body">
+              <div class="label">联系电话</div>
+              <div class="value"><a href="tel:15135475464">151 3547 5464</a></div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+            <div class="info-body">
+              <div class="label">电子邮箱</div>
+              <div class="value"><a href="mailto:2061323571@qq.com">2061323571@qq.com</a></div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-briefcase"></i></div>
+            <div class="info-body">
+              <div class="label">求职意向</div>
+              <div class="value">AI视频设计师 · 短视频创意设计师 · AIGC视觉设计师</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-right reveal" style="--delay:.12s">
+        <div class="about-cards">
+          <div class="quick-card">
+            <div class="q-icon c1"><i class="fas fa-video"></i></div>
+            <h4>AI视频全流程</h4>
+            <p>策划 / 脚本 / 素材生成 / 剪辑 / 后期</p>
+          </div>
+          <div class="quick-card">
+            <div class="q-icon c2"><i class="fas fa-wand-magic-sparkles"></i></div>
+            <h4>AIGC 熟练掌握</h4>
+            <p>Libtv / Photoshop / 主流出图 & 视频工具</p>
+          </div>
+          <div class="quick-card">
+            <div class="q-icon c3"><i class="fas fa-users-line"></i></div>
+            <h4>项目统筹能力</h4>
+            <p>20+ 校园活动 / 20 人团队管理经验</p>
+          </div>
+          <div class="quick-card">
+            <div class="q-icon c4"><i class="fas fa-rocket"></i></div>
+            <h4>持续学习</h4>
+            <p>紧跟 AIGC 新工具 / 新玩法 / 新风格</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== EXPERIENCE ========== -->
+<section id="experience" class="bg-alt">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow"><i class="fas fa-book-open"></i> Journey · 学习与工作经历</span>
+      <h2 class="section-title">从 <span class="grad">课堂学习</span> 到 <span class="grad">实战落地</span></h2>
+      <p class="section-desc">在设计与传播的科班基础上，自主深耕 AI 视频赛道，同时在学生工作中打磨统筹执行能力。</p>
+    </div>
+
+    <div class="timeline-wrap">
+      <!-- 学习经历 -->
+      <div class="timeline-col reveal">
+        <h3><span class="t-icon"><i class="fas fa-graduation-cap"></i></span> 学习经历</h3>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-date"><i class="far fa-calendar"></i> 2023.09 - 2025.06</div>
+            <h4 class="tl-title">视觉传达 · 本科</h4>
+            <div class="tl-org"><i class="fas fa-school"></i> 晋中信息学院</div>
+            <div class="tl-content">
+              <p><strong>主修课程：</strong></p>
+              <ul>
+                <li>视觉传达设计、数字媒体技术</li>
+                <li>影视剪辑基础、影视剧本创作</li>
+                <li>新媒体创意策划、传播学概论</li>
+                <li>艺术构图与色彩原理</li>
+              </ul>
+              <p style="margin-top:12px"><strong>自学技能沉淀：</strong></p>
+              <ul>
+                <li>系统自学 Photoshop 全链路设计</li>
+                <li>掌握 Libtv 视频制作工具与主流 AIGC 出图 / 视频生成工具</li>
+                <li>熟练 AI 真人视频渲染、AI动画、镜头调色、剧本撰写</li>
+                <li>实现创意策划 → 素材生成 → 剪辑包装 → 成片输出全流程独立</li>
+              </ul>
+              <div class="tl-tags">
+                <span class="tl-tag">Photoshop</span>
+                <span class="tl-tag">Libtv</span>
+                <span class="tl-tag">AIGC</span>
+                <span class="tl-tag">剧本</span>
+                <span class="tl-tag">剪辑</span>
+                <span class="tl-tag">调色</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 校园工作经历 -->
+      <div class="timeline-col reveal" style="--delay:.12s">
+        <h3><span class="t-icon"><i class="fas fa-briefcase"></i></span> 校园工作经历</h3>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-date"><i class="far fa-calendar"></i> 2022.09 - 2024.09</div>
+            <h4 class="tl-title">组织部部长</h4>
+            <div class="tl-org"><i class="fas fa-landmark"></i> 校学生会</div>
+            <div class="tl-content">
+              <ul>
+                <li>统筹 20+ 场校级大型活动（文艺汇演、宣讲、创新创业大赛）全流程策划、调度、落地</li>
+                <li>管理 20 余人部门团队：分工 / 考核 / 培训 / 跨部门协作对接</li>
+                <li>独立产出活动宣传物料：文案撰写 + 视觉设计 + 短视频剪辑，结合校园热点破圈</li>
+              </ul>
+              <div class="tl-tags">
+                <span class="tl-tag">项目统筹</span>
+                <span class="tl-tag">团队管理</span>
+                <span class="tl-tag">活动策划</span>
+                <span class="tl-tag">文案撰写</span>
+                <span class="tl-tag">宣传视频</span>
+              </div>
+              <div class="tl-result"><i class="fas fa-trophy"></i> 多次获评"优秀学生干部""优秀组织者"，多项活动获评校级优质活动</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PROJECTS ========== -->
+<section id="projects">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow"><i class="fas fa-folder-open"></i> Portfolio · 项目作品</span>
+      <h2 class="section-title">全品类 <span class="grad">AI视频</span> 项目经验</h2>
+      <p class="section-desc">涵盖 AI 真人短剧、AI 动画短剧、TVC 商业广告、创意剧情广告四大赛道，全流程独立制作。</p>
+    </div>
+
+    <div class="projects-grid">
+      <!-- 项目 1 -->
+      <article class="project-card pj-card-1 reveal">
+        <span class="pj-badge pink">真人短剧 · 2 项目</span>
+        <div class="pj-header">
+          <div class="pj-top">
+            <span class="pj-cat"><i class="fas fa-user-circle"></i> AI Live Action</span>
+          </div>
+          <div class="pj-num">01</div>
+          <h3>AI 真人现代剧短片</h3>
+          <div class="pj-date"><i class="far fa-calendar"></i> 2024.03 - 2024.06 · 3-5 min × 2</div>
+        </div>
+        <div class="pj-body">
+          <div class="pj-desc">
+            独立策划制作都市情感、职场励志两款 AI 真人短剧短片，主打轻量化、高质感短视频剧情内容，适配抖音、快手、视频号等平台传播。
+          </div>
+          <div>
+            <div class="pj-section-label">负责工作</div>
+            <ul class="pj-list">
+              <li>剧本选题策划、剧情脚本与分镜脚本设计</li>
+              <li>AI 真人角色建模与场景搭建、AIGC 素材生成</li>
+              <li>剪辑、调色、字幕包装、音效、成片输出</li>
+              <li>光影、表情、动作细节优化，解决画面僵硬与场景违和问题</li>
+            </ul>
+          </div>
+          <div>
+            <div class="pj-section-label">项目成果</div>
+            <ul class="pj-list">
+              <li>画面质感贴合真人实拍，剧情节奏流畅</li>
+              <li>掌握 AI 真人视频人物驱动、场景渲染、镜头切换核心技术</li>
+            </ul>
+          </div>
+          <div class="pj-skills">
+            <span class="pj-skill">剧本策划</span>
+            <span class="pj-skill">分镜设计</span>
+            <span class="pj-skill">AI角色</span>
+            <span class="pj-skill">Libtv</span>
+            <span class="pj-skill">剪辑调色</span>
+            <span class="pj-skill">包装输出</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 项目 2 -->
+      <article class="project-card pj-card-2 reveal" style="--delay:.1s">
+        <span class="pj-badge cyan">动画短剧 · 2 项目</span>
+        <div class="pj-header">
+          <div class="pj-top">
+            <span class="pj-cat"><i class="fas fa-dragon"></i> AI Animation</span>
+          </div>
+          <div class="pj-num">02</div>
+          <h3>AI 动画短剧</h3>
+          <div class="pj-date"><i class="far fa-calendar"></i> 2024.07 - 2024.10 · 1-3 min × 2</div>
+        </div>
+        <div class="pj-body">
+          <div class="pj-desc">
+            制作治愈系日常、轻悬疑两大风格 AI 二维动画短剧，主打轻量化动画短视频内容，适配新媒体平台流量传播。
+          </div>
+          <div>
+            <div class="pj-section-label">负责工作</div>
+            <ul class="pj-list">
+              <li>创意选题、动画剧本、角色人设与场景原画 AIGC 出图</li>
+              <li>动画镜头分镜设计、AI 动画动作绑定</li>
+              <li>画面渲染合成、后期剪辑与特效包装</li>
+              <li>全程把控风格统一性、剧情连贯性及画面质感</li>
+            </ul>
+          </div>
+          <div>
+            <div class="pj-section-label">项目成果</div>
+            <ul class="pj-list">
+              <li>风格统一、画面精良的 AI 动画短剧成品</li>
+              <li>熟练 AI 动画生成、帧动画优化、画面特效融合技巧</li>
+            </ul>
+          </div>
+          <div class="pj-skills">
+            <span class="pj-skill">动画剧本</span>
+            <span class="pj-skill">人设原画</span>
+            <span class="pj-skill">分镜设计</span>
+            <span class="pj-skill">动作绑定</span>
+            <span class="pj-skill">渲染合成</span>
+            <span class="pj-skill">特效包装</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 项目 3 -->
+      <article class="project-card pj-card-3 reveal" style="--delay:.2s">
+        <span class="pj-badge gold">TVC · 商业广告</span>
+        <div class="pj-header">
+          <div class="pj-top">
+            <span class="pj-cat"><i class="fas fa-ad"></i> Brand TVC</span>
+          </div>
+          <div class="pj-num">03</div>
+          <h3>品牌 TVC 视频广告</h3>
+          <div class="pj-date"><i class="far fa-calendar"></i> 2024.11 - 2024.12 · 15s 品牌片</div>
+        </div>
+        <div class="pj-body">
+          <div class="pj-desc">
+            为小众美妆品牌打造 15 秒品牌 TVC 短视频广告，主打轻奢、自然的品牌调性，用于小红书、抖音官方账号宣传及电商店铺首页展示。
+          </div>
+          <div>
+            <div class="pj-section-label">负责工作</div>
+            <ul class="pj-list">
+              <li>广告创意策划、短剧情脚本撰写、品牌视觉风格定位</li>
+              <li>AIGC 工具生成产品场景素材、人物出镜画面</li>
+              <li>视频剪辑、光影调色、品牌字幕包装、BGM 适配</li>
+              <li>贴合品牌调性优化整体画面质感，达到商业传播标准</li>
+            </ul>
+          </div>
+          <div>
+            <div class="pj-section-label">项目成果</div>
+            <ul class="pj-list">
+              <li>画面高级、节奏紧凑，精准传递品牌核心卖点</li>
+              <li>成片符合品牌商业宣传需求，获得品牌方认可</li>
+            </ul>
+          </div>
+          <div class="pj-skills">
+            <span class="pj-skill">创意策划</span>
+            <span class="pj-skill">品牌调性</span>
+            <span class="pj-skill">AIGC素材</span>
+            <span class="pj-skill">光影调色</span>
+            <span class="pj-skill">字幕包装</span>
+            <span class="pj-skill">BGM</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 项目 4 -->
+      <article class="project-card pj-card-4 reveal" style="--delay:.3s">
+        <span class="pj-badge purple">剧情 · 创意广告</span>
+        <div class="pj-header">
+          <div class="pj-top">
+            <span class="pj-cat"><i class="fas fa-lightbulb"></i> Story Ad</span>
+          </div>
+          <div class="pj-num">04</div>
+          <h3>创意剧情广告</h3>
+          <div class="pj-date"><i class="far fa-calendar"></i> 2025.01 - 2025.03 · 日常消费品</div>
+        </div>
+        <div class="pj-body">
+          <div class="pj-desc">
+            打造生活化创意剧情广告，聚焦日用消费品场景，以趣味剧情 + 产品植入的形式，打造高传播度短视频广告，适配新媒体流量传播逻辑。
+          </div>
+          <div>
+            <div class="pj-section-label">负责工作</div>
+            <ul class="pj-list">
+              <li>独立完成创意构思、剧情剧本创作、分镜设计</li>
+              <li>AI 工具完成全片素材生成、视频剪辑、特效合成</li>
+              <li>后期精修，优化剧情节奏与产品植入方式</li>
+              <li>兼顾观赏性与带货属性，平衡创意与商业价值</li>
+            </ul>
+          </div>
+          <div>
+            <div class="pj-section-label">项目成果</div>
+            <ul class="pj-list">
+              <li>广告剧情新颖、画面质感优质</li>
+              <li>完美平衡创意性与商业性，适配短视频平台流量推荐机制</li>
+            </ul>
+          </div>
+          <div class="pj-skills">
+            <span class="pj-skill">创意构思</span>
+            <span class="pj-skill">剧情剧本</span>
+            <span class="pj-skill">分镜设计</span>
+            <span class="pj-skill">素材生成</span>
+            <span class="pj-skill">特效合成</span>
+            <span class="pj-skill">产品植入</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SKILLS ========== -->
+<section id="skills" class="bg-alt">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow"><i class="fas fa-sliders"></i> Skills · 专业技能</span>
+      <h2 class="section-title">7 大核心能力 <span class="grad">全链路覆盖</span></h2>
+      <p class="section-desc">从视觉设计、AI 创作到项目统筹，一人即可独立完成完整视频项目。</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skills-left reveal">
+        <h3>核心技能 <span class="grad">熟练度</span></h3>
+        <p class="skills-lede">自主深耕 AIGC 视频赛道，持续跟进行业新技术、新工具，擅长从 0 到 1 打造差异化、高质感视频内容。</p>
+
+        <div class="skill-bars">
+          <div class="skill-bar-wrap">
+            <div class="skill-head">
+              <span class="skill-name"><i class="fas fa-pen-ruler"></i> 视觉设计 · Photoshop</span>
+              <span class="skill-pct">95%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-pct="95"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-head">
+              <span class="skill-name"><i class="fas fa-film"></i> AI 视频创作 · Libtv 等</span>
+              <span class="skill-pct">92%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-pct="92"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-head">
+              <span class="skill-name"><i class="fas fa-wand-magic-sparkles"></i> AIGC 出图与素材</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-pct="90"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-head">
+              <span class="skill-name"><i class="fas fa-clapperboard"></i> 视频后期 · 剪辑 / 调色 / 包装</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-pct="90"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-head">
+              <span class="skill-name"><i class="fas fa-pen-to-square"></i> 文案与剧本策划</span>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-pct="88"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-head">
+              <span class="skill-name"><i class="fas fa-diagram-project"></i> 项目统筹与团队协作</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-pct="90"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-head">
+              <span class="skill-name"><i class="fas fa-hashtag"></i> 新媒体平台适配与运营</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-pct="85"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-right reveal" style="--delay:.15s">
+        <div class="skill-card">
+          <div class="sc-icon"><i class="fas fa-palette"></i></div>
+          <h4>视觉设计能力</h4>
+          <p>精通 PS，海报 / 排版 / 精修 / 校色 / 包装，构图色彩扎实，审美贴合主流趋势。</p>
+        </div>
+        <div class="skill-card">
+          <div class="sc-icon"><i class="fas fa-video"></i></div>
+          <h4>AI视频创作能力</h4>
+          <p>Libtv 与主流 AI 视频工具精通，真人 & 动画全流程独立制作，解决瑕疵与违和。</p>
+        </div>
+        <div class="skill-card">
+          <div class="sc-icon"><i class="fas fa-image"></i></div>
+          <h4>AIGC创作能力</h4>
+          <p>主流出图工具熟练，人设 / 原画 / 广告 / 海报精准调控，高效产出高质量素材。</p>
+        </div>
+        <div class="skill-card">
+          <div class="sc-icon"><i class="fas fa-magic"></i></div>
+          <h4>视频后期能力</h4>
+          <p>剪辑拼接 / 转场特效 / 画面调色 / 字幕音效 / 合成全流程，覆盖短剧广告短视频。</p>
+        </div>
+        <div class="skill-card">
+          <div class="sc-icon"><i class="fas fa-scroll"></i></div>
+          <h4>文案策划能力</h4>
+          <p>专业剧本写作，短剧 / 广告 / 分镜脚本，结合流量逻辑与商业需求，节奏流畅创意新颖。</p>
+        </div>
+        <div class="skill-card">
+          <div class="sc-icon"><i class="fas fa-people-group"></i></div>
+          <h4>统筹协作能力</h4>
+          <p>项目统筹、流程梳理、团队协作经验丰富，适配团队协作或独立接单两种模式。</p>
+        </div>
+        <div class="skill-card" style="grid-column:span 2">
+          <div class="sc-icon"><i class="fas fa-hashtag"></i></div>
+          <h4>附加能力 · 平台与热点</h4>
+          <p>熟悉抖音、小红书、视频号等新媒体平台内容规则与流量逻辑，可根据平台调性优化视频风格与内容节奏，具备良好的热点敏感度与创意迭代能力。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== STRENGTHS ========== -->
+<section id="strengths">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow"><i class="fas fa-gem"></i> Strengths · 个人优势与特质</span>
+      <h2 class="section-title">为什么选择 <span class="grad">我</span></h2>
+      <p class="section-desc">技能全面 + 学习力强 + 审美出众 + 执行力高 + 善于沟通。</p>
+    </div>
+
+    <div class="strengths-grid">
+      <div class="strength-card reveal">
+        <div class="st-num">01</div>
+        <div class="st-icon"><i class="fas fa-link"></i></div>
+        <h4>技能全面 · 全链路落地</h4>
+        <p>从创意策划、脚本撰写、AI 素材生成、视频制作到后期包装全流程掌握，无需团队辅助即可独立完成完整视频项目。</p>
+      </div>
+      <div class="strength-card reveal" style="--delay:.08s">
+        <div class="st-num">02</div>
+        <div class="st-icon"><i class="fas fa-rocket"></i></div>
+        <h4>学习力强 · 紧跟趋势</h4>
+        <p>自主深耕 AIGC 视频赛道，持续跟进新技术、新玩法、新风格，擅长快速吸收新工具与新技巧，贴合行业潮流产出年轻化作品。</p>
+      </div>
+      <div class="strength-card reveal" style="--delay:.16s">
+        <div class="st-num">03</div>
+        <div class="st-icon"><i class="fas fa-star"></i></div>
+        <h4>审美出众 · 创意突出</h4>
+        <p>扎实的艺术审美与创意构思能力，不拘泥于模板化创作，擅长结合项目需求打造差异化、高质感视频，兼顾观赏与商业价值。</p>
+      </div>
+      <div class="strength-card reveal" style="--delay:.24s">
+        <div class="st-num">04</div>
+        <div class="st-icon"><i class="fas fa-bullseye"></i></div>
+        <h4>执行力强 · 统筹高效</h4>
+        <p>学生干部任职沉淀的统筹管理能力，严谨细致、责任心强，具备良好的时间管理能力，高效把控进度，按时高质量交付。</p>
+      </div>
+      <div class="strength-card reveal" style="--delay:.32s">
+        <div class="st-num">05</div>
+        <div class="st-icon"><i class="fas fa-comments"></i></div>
+        <h4>善于沟通 · 团队适配</h4>
+        <p>优秀的沟通协调与团队协作能力，能够精准对接需求，理解客户与团队诉求，快速配合完成项目优化与迭代。</p>
+      </div>
+      <div class="strength-card reveal" style="--delay:.4s">
+        <div class="st-num">+</div>
+        <div class="st-icon"><i class="fas fa-heart"></i></div>
+        <h4>热爱创作 · 持续深耕</h4>
+        <p>热爱视觉与视频创作，愿意在 AI 视频赛道持续深耕，以饱满的热情持续输出高质量、高适配的视觉内容，为团队创造价值。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SELF EVALUATION ========== -->
+<section id="evaluation" class="bg-alt">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow"><i class="fas fa-quote-left"></i> Self Introduction · 自我评价</span>
+      <h2 class="section-title">关于 <span class="grad">我</span></h2>
+    </div>
+
+    <div class="eval-wrap reveal">
+      <div class="eval-side">
+        <span class="eval-badge"><i class="fas fa-certificate"></i> 2025 届应届毕业生</span>
+        <h3>深耕 <span class="grad">AI 视频</span> 赛道<br>愿与团队共创价值</h3>
+        <div class="eval-stat-row">
+          <div class="es-item">
+            <div class="es-num">4+</div>
+            <div class="es-label">项目赛道</div>
+          </div>
+          <div class="es-item">
+            <div class="es-num">20+</div>
+            <div class="es-label">统筹活动</div>
+          </div>
+          <div class="es-item">
+            <div class="es-num">6+</div>
+            <div class="es-label">独立项目</div>
+          </div>
+          <div class="es-item">
+            <div class="es-num">7</div>
+            <div class="es-label">核心能力</div>
+          </div>
+        </div>
+      </div>
+      <div class="eval-content">
+        <p>本人为 2025 届应届毕业生，深耕 AI 视频设计与新媒体视觉创作领域，具备扎实的设计功底、成熟的 AIGC 创作技能和丰富的全品类 AI 视频项目经验，熟练覆盖短剧、商业广告、创意短视频等多场景创作。</p>
+        <p>在校任职期间积累了优秀的统筹规划、团队协作与高效执行能力，对待工作严谨专注、热爱创作，具备极强的学习能力和创新思维。</p>
+        <p>能够快速适配职场工作节奏，精准落地各类 AI 视频设计、创意制作需求，持续输出高质量、高适配的视觉内容，愿意持续深耕 AI 视频赛道，为团队创造优质价值。</p>
+        <div class="eval-sign">
+          <div>
+            <div class="sign-name">—— Xue Yingying</div>
+            <div class="sign-title">AI Video Designer · 2025</div>
+          </div>
+          <a href="#contact" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i> 联系我合作
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow"><i class="fas fa-envelope-open-text"></i> Contact · 联系方式</span>
+      <h2 class="section-title">期待与您 <span class="grad">合作</span></h2>
+      <p class="section-desc">如果您有 AI 视频项目需求，或者正在寻找合适的团队成员，欢迎随时联系我。</p>
+    </div>
+
+    <div class="contact-wrap reveal">
+      <div class="contact-left">
+        <h3>让我们一起<br>创造 <span class="grad">精彩的作品</span></h3>
+        <p class="contact-lede">无论是 AI 真人短剧、AI 动画、品牌 TVC 还是创意剧情广告，我都能提供从 0 到 1 的全流程解决方案。欢迎电话、邮件或社交平台联系。</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="ci-icon c1"><i class="fas fa-phone-volume"></i></div>
+            <div class="ci-body">
+              <div class="ci-label">Phone · 电话</div>
+              <div class="ci-value"><a href="tel:15135475464">151 3547 5464</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon c2"><i class="fas fa-envelope"></i></div>
+            <div class="ci-body">
+              <div class="ci-label">Email · 邮箱</div>
+              <div class="ci-value"><a href="mailto:2061323571@qq.com">2061323571@qq.com</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon c3"><i class="fas fa-location-dot"></i></div>
+            <div class="ci-body">
+              <div class="ci-label">Location · 位置</div>
+              <div class="ci-value">中国 · 山西（可接受异地合作）</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon c4"><i class="fas fa-briefcase"></i></div>
+            <div class="ci-body">
+              <div class="ci-label">Status · 状态</div>
+              <div class="ci-value" style="color:#10B981"><i class="fas fa-circle" style="font-size:8px;margin-right:6px"></i>开放合作机会 · 全职 / 项目均可</div>
+            </div>
+          </div>
+        </div>
+        <div class="social-row">
+          <a href="#" class="social-btn s1" aria-label="微信"><i class="fab fa-weixin"></i></a>
+          <a href="#" class="social-btn s2" aria-label="抖音"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="social-btn s3" aria-label="小红书"><i class="fas fa-book"></i></a>
+          <a href="#" class="social-btn s4" aria-label="作品集"><i class="fas fa-briefcase"></i></a>
+        </div>
+      </div>
+
+      <div class="contact-right">
+        <h4><i class="fas fa-paper-plane" style="color:var(--accent-1);margin-right:8px"></i> 发送合作邀请</h4>
+        <p>填写下方信息，我会在 24 小时内回复您。</p>
+        <form onsubmit="event.preventDefault();alert('感谢您的留言！我会尽快与您联系。');this.reset();">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">您的称呼</label>
+              <input type="text" id="name" placeholder="请输入姓名或公司名" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">联系方式</label>
+              <input type="text" id="phone" placeholder="手机 / 微信 / 邮箱" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="type">合作类型</label>
+            <input type="text" id="type" placeholder="全职机会 / 项目合作 / 短剧 / 广告 / 其他">
+          </div>
+          <div class="form-group">
+            <label for="msg">需求描述</label>
+            <textarea id="msg" placeholder="简要描述您的项目需求或合作意向……"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg" style="width:100%">
+            <i class="fas fa-paper-plane"></i> 发送合作邀请
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="foot-brand">
+        <a href="#hero" class="brand" style="display:inline-flex">
+          <div class="brand-logo">X</div>
+          <div class="brand-text">
+            <span class="brand-cn">薛盈盈</span>
+            <span class="brand-en">Xue Yingying · AI Video Designer</span>
+          </div>
+        </a>
+        <p>2025 届应届毕业生 · AI 视频设计师。短剧、TVC、创意广告全流程独立制作，期待与您合作共创。</p>
+      </div>
+      <div class="foot-col">
+        <h5>导航</h5>
+        <ul>
+          <li><a href="#about">关于我</a></li>
+          <li><a href="#experience">学习与工作</a></li>
+          <li><a href="#projects">项目作品</a></li>
+          <li><a href="#skills">专业技能</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>服务</h5>
+        <ul>
+          <li><a href="#projects">AI 真人短剧</a></li>
+          <li><a href="#projects">AI 动画短剧</a></li>
+          <li><a href="#projects">品牌 TVC 广告</a></li>
+          <li><a href="#projects">创意剧情广告</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>联系</h5>
+        <ul>
+          <li><a href="tel:15135475464">151 3547 5464</a></li>
+          <li><a href="mailto:2061323571@qq.com">2061323571@qq.com</a></li>
+          <li><a href="#contact">全职机会</a></li>
+          <li><a href="#contact">项目合作</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2025 Xue Yingying. All rights reserved.</div>
+      <div>Designed & Built with <span class="heart">❤</span> by Yingying · AI Video Designer Portfolio</div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<a href="#hero" class="to-top" id="toTop" aria-label="返回顶部">
+  <i class="fas fa-arrow-up"></i>
+</a>
+
+<script>
+// ====== DOM References ======
+const navbar = document.getElementById('navbar');
+const menuBtn = document.getElementById('menuBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+const navLinks = document.querySelectorAll('#navLinks a, .mobile-menu a[data-link]');
+const toTopBtn = document.getElementById('toTop');
+const revealEls = document.querySelectorAll('.reveal');
+const skillFills = document.querySelectorAll('.skill-fill');
+const visualCard = document.getElementById('visualCard');
+
+// ====== Navbar Scroll State ======
+const onScroll = () => {
+  const y = window.scrollY;
+  navbar.classList.toggle('scrolled', y > 40);
+  toTopBtn.classList.toggle('visible', y > 500);
+
+  // Active section tracking
+  const sections = document.querySelectorAll('section[id]');
+  let current = '';
+  sections.forEach(s => {
+    const top = s.offsetTop - 120;
+    if (y >= top) current = s.id;
+  });
+  if (current) {
+    document.querySelectorAll('#navLinks a').forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+    document.querySelectorAll('.mobile-menu a[data-link]').forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+};
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+// ====== Mobile Menu ======
+const closeMenu = () => {
+  menuBtn.classList.remove('open');
+  mobileMenu.classList.remove('open');
+  menuBtn.setAttribute('aria-expanded', 'false');
+  mobileMenu.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+};
+const openMenu = () => {
+  menuBtn.classList.add('open');
+  mobileMenu.classList.add('open');
+  menuBtn.setAttribute('aria-expanded', 'true');
+  mobileMenu.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+};
+menuBtn.addEventListener('click', () => {
+  menuBtn.classList.contains('open') ? closeMenu() : openMenu();
+});
+document.querySelectorAll('.mobile-menu a').forEach(a => a.addEventListener('click', closeMenu));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+
+// ====== Smooth Scroll for all anchor links ======
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const href = a.getAttribute('href');
+    if (href.length > 1) {
+      const target = document.querySelector(href);
+      if (target) {
+        e.preventDefault();
+        const offset = 70;
+        const top = target.getBoundingClientRect().top + window.scrollY - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    }
+  });
+});
+
+// ====== IntersectionObserver Reveal ======
+const revealIO = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      revealIO.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+revealEls.forEach(el => revealIO.observe(el));
+
+// ====== Skill Bars Animation ======
+let skillsAnimated = false;
+const animateSkills = () => {
+  if (skillsAnimated) return;
+  const skills = document.getElementById('skills');
+  const rect = skills.getBoundingClientRect();
+  if (rect.top < window.innerHeight * 0.75 && rect.bottom > 0) {
+    skillsAnimated = true;
+    skillFills.forEach(f => {
+      const pct = f.dataset.pct || '80';
+      requestAnimationFrame(() => { f.style.width = pct + '%'; });
+    });
+  }
+};
+window.addEventListener('scroll', animateSkills, { passive: true });
+window.addEventListener('load', animateSkills);
+
+// ====== Hero Visual Tilt Effect (Desktop only) ======
+if (visualCard && window.matchMedia('(min-width:1024px)').matches) {
+  visualCard.addEventListener('mousemove', e => {
+    const rect = visualCard.getBoundingClientRect();
+    const x = (e.clientX - rect.left) / rect.width - 0.5;
+    const y = (e.clientY - rect.top) / rect.height - 0.5;
+    visualCard.style.transform = `perspective(1200px) rotateY(${x * 10}deg) rotateX(${-y * 10}deg) scale(1.02)`;
+  });
+  visualCard.addEventListener('mouseleave', () => {
+    visualCard.style.transform = 'perspective(1200px) rotateY(-5deg) rotateX(3deg) scale(1)';
+  });
+}
+
+// ====== Form handling (prevent default is inline) ======
+// Form action handled via onsubmit inline.
+
+// ====== Console welcome ======
+console.log('%c👋 你好！欢迎来到薛盈盈的个人作品集',
+  'background:linear-gradient(135deg,#8B5CF6,#EC4899);color:#fff;padding:10px 16px;border-radius:8px;font-size:14px;font-weight:bold;');
+console.log('%cAI Video Designer · 2025 应届毕业生 · 期待合作',
+  'color:#B8B8D0;font-size:12px;');
+</script>
+</body>
+</html>
